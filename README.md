@@ -3,9 +3,9 @@
 
 
 ## Манифесты
-- [deployments.yaml](deployments.yaml)
-- [services.yaml](services.yaml)
-- [network-policies.yaml](network-policies.yaml)
+- [deployments.yaml](https://github.com/ryltsevavikyla-coder/kubernetes_8/blob/main/deployments.yaml)
+- [services.yaml](https://github.com/ryltsevavikyla-coder/kubernetes_8/blob/main/services.yaml)
+- [network-policies.yaml](https://github.com/ryltsevavikyla-coder/kubernetes_8/blob/main/network-policies.yaml)
 
 ## Результат
 
